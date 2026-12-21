@@ -4,6 +4,15 @@ AI-powered B2B lead-generation and outreach cockpit for cybersecurity sales team
 
 Open the app in the morning, see a curated stack of high-fit prospects with everything needed to close — contact info, threat-relevance signals, talk tracks, and a ready-to-send email — and get to "hit reply" in under 60 seconds per lead.
 
+## Live demo & status
+
+- **Demo:** https://beacon-sable.vercel.app (register an account to try it)
+- **Status (checked 2026-12-21):** ✅ Live. The production database is Turso (libSQL), and the login API answers. `ANTHROPIC_API_KEY` and `HUNTER_API_KEY` are set in Vercel.
+
+Cleanup:
+- GitHub Pages is switched on for this repo, but https://schuettemarkus.github.io/beacon/ is a 404. Turn Pages off in Settings → Pages.
+- The Release Please workflow has failed since May. It usually needs Settings → Actions → "Allow GitHub Actions to create and approve pull requests".
+
 ## Quick Start
 
 ```bash
@@ -37,7 +46,7 @@ Open [http://localhost:3000](http://localhost:3000).
 - **Animation**: Framer Motion
 - **Charts**: Recharts
 - **State**: Zustand (client) + TanStack Query (server)
-- **Database**: Prisma + SQLite (swap-ready for Postgres)
+- **Database**: Prisma + SQLite locally; Turso (libSQL) in production
 - **Package Manager**: pnpm
 
 ## Architecture
